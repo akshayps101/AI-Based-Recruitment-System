@@ -1,0 +1,14 @@
+[project]
+name = "ai-recruitment-backend"
+version = "1.0.0"
+description = "FastAPI backend for AI recruitment dashboard."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0,<0.116.0",
+    "uvicorn[standard]>=0.30.0,<0.31.0",
+    "python-multipart>=0.0.9,<0.1.0",
+    "pydantic[email]>=2.8.0,<3.0.0",
+    "pydantic-settings>=2.4.0,<3.0.0",
+    "PyPDF2>=3.0.1,<4.0.0",
+]

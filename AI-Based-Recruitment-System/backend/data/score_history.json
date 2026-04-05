@@ -1,0 +1,150 @@
+[
+  {
+    "id": "a7c751a3-41ae-4dba-aa10-418e988358c0",
+    "candidate_id": "21f9bd73-df52-46c8-b578-da22a6c06a47",
+    "job_id": "f53c9a79-e120-4d31-ad8b-cb8c34dc5b6b",
+    "match_score": 0,
+    "matched_skills": [],
+    "missing_skills": [
+      "Axios",
+      "React",
+      "Tailwind CSS",
+      "Testing",
+      "TypeScript"
+    ],
+    "summary": "afaffadf matches 0/5 required skills for Frontend Engineer with a score of 0.",
+    "recommendation": "Needs Review",
+    "scored_at": "2026-02-12T09:26:24.065084+00:00"
+  },
+  {
+    "id": "9a202f98-840f-4115-b7a7-6f00f6e8eaa8",
+    "candidate_id": "5f406364-454e-49fa-9c6d-7bc7aa2fa7a7",
+    "job_id": "f53c9a79-e120-4d31-ad8b-cb8c34dc5b6b",
+    "match_score": 0,
+    "matched_skills": [],
+    "missing_skills": [
+      "Axios",
+      "React",
+      "Tailwind CSS",
+      "Testing",
+      "TypeScript"
+    ],
+    "summary": "akshay matches 0/5 required skills for Frontend Engineer with a score of 0.",
+    "recommendation": "Needs Review",
+    "scored_at": "2026-02-12T10:17:43.584556+00:00"
+  },
+  {
+    "id": "d3d53d5a-6124-464c-8c75-e640c54ae643",
+    "candidate_id": "a5e279a0-ad07-47c9-a759-9406ccbd75ab",
+    "job_id": "f53c9a79-e120-4d31-ad8b-cb8c34dc5b6b",
+    "match_score": 0,
+    "matched_skills": [],
+    "missing_skills": [
+      "Axios",
+      "React",
+      "Tailwind CSS",
+      "Testing",
+      "TypeScript"
+    ],
+    "summary": "Akshay P S matches 0/5 required skills for Frontend Engineer with a score of 0.",
+    "recommendation": "Needs Review",
+    "scored_at": "2026-02-12T11:37:55.951009+00:00"
+  },
+  {
+    "id": "6659d411-4fac-4dfb-83e9-da77e54a0a7d",
+    "candidate_id": "181e138b-8f9b-4ca4-a95d-62f722ccf3e0",
+    "job_id": "f53c9a79-e120-4d31-ad8b-cb8c34dc5b6b",
+    "match_score": 0,
+    "matched_skills": [],
+    "missing_skills": [
+      "Axios",
+      "React",
+      "Tailwind CSS",
+      "Testing",
+      "TypeScript"
+    ],
+    "summary": "akshay matches 0/5 required skills for Frontend Engineer with a score of 0.",
+    "recommendation": "Needs Review",
+    "scored_at": "2026-02-12T12:50:54.632643+00:00"
+  },
+  {
+    "id": "d669482b-4d76-4f75-9327-6db89f0b68e0",
+    "candidate_id": "3137a2f0-9a47-4b40-b66f-f88fdf242faf",
+    "job_id": "3c77decf-9f3e-49fb-bd8e-3abec8743f92",
+    "match_score": 4,
+    "matched_skills": [],
+    "missing_skills": [
+      "Data Visualization",
+      "Excel",
+      "Machine Learning basics",
+      "NumPy",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "summary": "Personal Info matches 0/8 required skills for Data Analyst with a score of 4.",
+    "recommendation": "Needs Review",
+    "scored_at": "2026-04-03T09:00:06.609097+00:00"
+  },
+  {
+    "id": "ec8c00c7-6d40-4898-adfa-3c180f71d543",
+    "candidate_id": "ab2cb478-0653-4553-ad22-1d5b89f139d4",
+    "job_id": "3c77decf-9f3e-49fb-bd8e-3abec8743f92",
+    "match_score": 4,
+    "matched_skills": [],
+    "missing_skills": [
+      "Data Visualization",
+      "Excel",
+      "Machine Learning basics",
+      "NumPy",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "summary": "Personal Info matches 0/8 required skills for Data Analyst with a score of 4.",
+    "recommendation": "Needs Review",
+    "scored_at": "2026-04-03T09:00:27.409263+00:00"
+  },
+  {
+    "id": "e4767899-05db-4f4f-9782-bb70680034e3",
+    "candidate_id": "65c0818d-a75f-4d88-97ab-1098d2e26f95",
+    "job_id": "3c77decf-9f3e-49fb-bd8e-3abec8743f92",
+    "match_score": 4,
+    "matched_skills": [],
+    "missing_skills": [
+      "Data Visualization",
+      "Excel",
+      "Machine Learning basics",
+      "NumPy",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "summary": "Personal Info matches 0/8 required skills for Data Analyst with a score of 4.",
+    "recommendation": "Needs Review",
+    "scored_at": "2026-04-03T09:00:30.412466+00:00"
+  },
+  {
+    "id": "3ad8520f-456b-49e3-8a2c-958359621ad7",
+    "candidate_id": "25061b21-036c-4ba9-a695-883aef387364",
+    "job_id": "3c77decf-9f3e-49fb-bd8e-3abec8743f92",
+    "match_score": 4,
+    "matched_skills": [],
+    "missing_skills": [
+      "Data Visualization",
+      "Excel",
+      "Machine Learning basics",
+      "NumPy",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "summary": "Personal Info matches 0/8 required skills for Data Analyst with a score of 4.",
+    "recommendation": "Needs Review",
+    "scored_at": "2026-04-03T09:14:00.808937+00:00"
+  }
+]

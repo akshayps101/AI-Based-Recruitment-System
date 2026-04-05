@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Senior AI Engineer",
+    "department": "Engineering",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "description": "Build and deploy production-ready ML systems, partner with product teams, and improve model quality and reliability.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "PyTorch",
+      "MLOps",
+      "SQL"
+    ],
+    "min_experience": 4,
+    "status": "open",
+    "id": "4fb3a0f3-ec63-4ba3-8915-4431c6163fdb",
+    "created_at": "2026-02-12T07:50:04.253914+00:00"
+  },
+  {
+    "title": "Frontend Engineer",
+    "department": "Product Engineering",
+    "location": "Hybrid",
+    "employment_type": "Full-time",
+    "description": "Create polished, accessible React experiences with reliable API integrations and high-performance UX.",
+    "required_skills": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Axios",
+      "Testing"
+    ],
+    "min_experience": 3,
+    "status": "open",
+    "id": "f53c9a79-e120-4d31-ad8b-cb8c34dc5b6b",
+    "created_at": "2026-02-12T07:50:04.254006+00:00"
+  },
+  {
+    "title": "Data Analyst",
+    "department": "Engineering",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "description": "We are looking for a Data Analyst to join our team. The candidate will be responsible for collecting, analyzing, and interpreting large datasets to help in decision-making.\n\nResponsibilities:\n- Analyze structured and unstructured data\n- Create dashboards and reports\n- Work with SQL databases\n- Perform data cleaning and preprocessing\n- Support business insights using data visualization tools\n\nRequirements:\n- Basic knowledge of Python and SQL\n- Familiarity with Excel and Power BI/Tableau\n- Understanding of data analysis techniques\n- Good problem-solving skills\n- Strong communication skills\n\nFreshers are welcome to apply.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Data Visualization",
+      "Pandas",
+      "NumPy",
+      "Machine Learning basics"
+    ],
+    "min_experience": 0.0,
+    "status": "open",
+    "id": "3c77decf-9f3e-49fb-bd8e-3abec8743f92",
+    "created_at": "2026-04-03T08:59:31.730118+00:00"
+  }
+]

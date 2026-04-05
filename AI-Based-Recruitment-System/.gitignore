@@ -1,0 +1,9 @@
+.venv/
+.venv-d/
+.venv-run/
+.uv-cache/
+__pycache__/ 
+backend/.env
+frontend/.env
+frontend/node_modules/
+frontend/dist/
